@@ -287,9 +287,21 @@ static void ts_process(struct platform_device *pdev)
 
 int frontend_probe(struct platform_device *pdev)
 {
+	int ret = 0;
+
 #ifdef CONFIG_OF
 	if (pdev->dev.of_node)
 		ts_process(pdev);
+#endif
+
+#if (defined CONFIG_AMLOGIC_DVB_EXTERN ||\
+		defined CONFIG_AMLOGIC_DVB_EXTERN_MODULE)
+	ret = dvb_extern_register_frontend();
+	if (ret) {
+		dprint_i("aml register dvb frontend failed.\n");
+
+		return ret;
+	}
 #endif
 
 	return 0;
@@ -321,5 +333,10 @@ void frontend_config_ts_sid(void)
 
 int frontend_remove(void)
 {
+#if (defined CONFIG_AMLOGIC_DVB_EXTERN ||\
+		defined CONFIG_AMLOGIC_DVB_EXTERN_MODULE)
+	dvb_extern_unregister_frontend();
+#endif
+
 	return 0;
 }

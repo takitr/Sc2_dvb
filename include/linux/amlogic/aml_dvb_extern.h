@@ -92,7 +92,7 @@ int dvb_tuner_ops_get_index(void);
 
 struct dvb_tuner *get_dvb_tuners(void);
 
-int dvb_extern_register_frontend(struct dvb_adapter *adapter);
+int dvb_extern_register_frontend(void);
 int dvb_extern_unregister_frontend(void);
 
 struct demod_ops *dvb_demod_ops_create(void);
