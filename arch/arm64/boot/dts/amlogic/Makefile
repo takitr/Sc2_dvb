@@ -27,6 +27,7 @@ dtb-y += sc2_s905x4_sei_smb_280_id6.dtb
 dtb-y += sc2_s905x4_sei_smb_280_id7.dtb
 dtb-y += sc2_s905x4_ugoos_am7.dtb
 dtb-y += sc2_s905x4_ugoos_x4.dtb
+dtb-y += sc2_s905x4_mecool_kt1.dtb
 dtb-y += t7_a311d2_beelink_gt_king_ii_4g.dtb
 dtb-y += t7_a311d2_beelink_gt_king_ii_8g.dtb
 dtb-y += t7_a311d2_khadas_vim4.dtb
