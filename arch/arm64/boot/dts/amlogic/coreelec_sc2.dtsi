@@ -170,6 +170,8 @@
 	};
 
 	/delete-node/ adc_keypad;
+	/delete-node/ dvb-extern;
+	/delete-node/ demux;
 };
 
 &meson_fb {
