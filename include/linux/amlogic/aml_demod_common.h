@@ -221,7 +221,7 @@ typedef struct dvb_frontend *(*dm_attach_cb)(const struct demod_config *config);
 	__r; \
 })
 
-#define aml_dvb_detach(FUNC) symbol_put_addr(FUNC)
+#define aml_dvb_detach(FUNC) symbol_put(FUNC)
 
 #define AML_DEMOD_ATTACH_FUNCTION(name) \
 static inline struct dvb_frontend *name##_attach(\

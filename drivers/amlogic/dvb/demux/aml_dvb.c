@@ -634,6 +634,8 @@ static int aml_dvb_remove(struct platform_device *pdev)
 
 	ts_output_destroy();
 
+	frontend_remove();
+
 	mutex_destroy(&advb->mutex);
 	aml_dvb_put_adapter(padapter);
 	class_unregister(&aml_stb_class);
