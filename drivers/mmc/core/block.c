@@ -3032,8 +3032,8 @@ static int mmc_blk_probe(struct mmc_card *card)
 		if (mmc_add_disk(part_md))
 			goto out;
 #ifdef CONFIG_MMC_MESON_GX
-		if (part_md->area_type == MMC_BLK_DATA_AREA_BOOT)
-			add_fake_boot_partition(part_md->disk, "bootloader%d", idx++);
+		//if (part_md->area_type == MMC_BLK_DATA_AREA_BOOT)
+		//	add_fake_boot_partition(part_md->disk, "bootloader%d", idx++);
 #endif
 	}
 
